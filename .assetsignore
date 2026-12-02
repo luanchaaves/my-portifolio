@@ -1,0 +1,12 @@
+# Cloudflare Workers Static Assets ignore file
+.git
+.github
+node_modules
+scratch
+_worker.js
+wrangler.toml
+package.json
+package-lock.json
+*.log
+lighthouse-*.json
+screenshots*

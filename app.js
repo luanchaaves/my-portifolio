@@ -50,7 +50,7 @@ function initCursorSpotlight() {
   renderRing();
 
   // Hover detection for interactive elements
-  const clickables = document.querySelectorAll('a, button, .tech-node, input, .project-showcase-item');
+  const clickables = document.querySelectorAll('a, button, .tech-node, input, .project-showcase-item, .academic-card, .cert-card, .channel-card');
   clickables.forEach(el => {
     el.addEventListener('mouseenter', () => ring.classList.add('active'));
     el.addEventListener('mouseleave', () => ring.classList.remove('active'));
@@ -184,7 +184,7 @@ function initTiltCards() {
 }
 
 /* --------------------------------------------------------------------------
-   5. Interactive Terminal Simulator
+   5. Interactive Terminal Simulator (Alinhado ao Currículo Oficial)
    -------------------------------------------------------------------------- */
 function initInteractiveTerminal() {
   const input = document.getElementById('termInput');
@@ -192,13 +192,16 @@ function initInteractiveTerminal() {
   if (!input || !history) return;
 
   const commands = {
-    help: 'Comandos disponíveis: status, docker, stacks, projects, whoami, clear, contact',
-    status: '<span style="color:#10B981">✓ All Systems Operational</span> | Cluster GCP: Active | Uptime: 99.98%',
-    docker: 'CONTAINER ID   IMAGE                 STATUS         PORTS<br>a8f9c102       portfolio-luan:v2.6   Up 42 hours    0.0.0.0:8088->80/tcp<br>b3e10419       autodetail-erp:prod   Up 12 days     0.0.0.0:3000->3000/tcp',
-    stacks: 'Google Cloud Platform (GCP), Kubernetes, Docker, Linux, CI/CD, Grafana, Zabbix, TypeScript, Node.js',
-    projects: '1. AutoDetail ERP (Multi-tenant SaaS)<br>2. RoboLed Partner & Infra Hub<br>3. DevOps Home Lab & CI/CD Pipelines',
-    whoami: 'Luan Chaves — DevOps Engineer & Software Developer (São Paulo, Brasil)',
-    contact: 'Email: contato@luanchaves.com.br | GitHub: @luanchaaves | LinkedIn: /in/luan-chaves',
+    help: 'Comandos disponíveis: <span style="color:var(--color-cyan)">curriculo, exp, formacao, cert, skills, contato, whoami, status, clear</span>',
+    whoami: '<strong>Luan Chaves</strong> — DevOps | Desenvolvedor | Cloud & Infraestrutura<br>Localização: São Bernardo do Campo, São Paulo, Brasil<br>Perfil: Esforçado, Criativo e Flexível (5 anos no mercado de TI)',
+    curriculo: '<strong>Resumo Profissional:</strong><br>Profissional DevOps com sólida trajetória em infraestrutura tradicional, evoluindo para automações e hoje focado em confiabilidade, escalabilidade e eficiência operacional.<br>Amplo domínio de Linux, Bash, AWS, GCP, Docker, CI/CD, n8n, Python e JavaScript.',
+    resume: '<strong>Resumo Profissional:</strong><br>Profissional DevOps com sólida trajetória em infraestrutura tradicional, evoluindo para automações e hoje focado em confiabilidade, escalabilidade e eficiência operacional.<br>Amplo domínio de Linux, Bash, AWS, GCP, Docker, CI/CD, n8n, Python e JavaScript.',
+    exp: '<strong>Experiência Profissional (Histórico):</strong><br>1. <span style="color:var(--color-cyan)">Eletromidia</span> — DevOps (Mar 2026 – Presente)<br>2. <span style="color:var(--color-cyan)">Pravaler</span> — DevOps (Mai 2025 – Set 2025)<br>3. <span style="color:var(--color-cyan)">Loggi</span> — Analista de Infraestrutura de TI (Jun 2024 – Mai 2025)<br>4. <span style="color:var(--color-cyan)">Suporte Serviços de Segurança Ltda</span> — Analista de Infra & Segurança Eletrônica (Fev 2024 – Jun 2024)<br>5. <span style="color:var(--color-cyan)">Nilarts Comunicação Visual</span> — Assistente de Infraestrutura de TI (Fev 2021 – Fev 2023)',
+    formacao: '<strong>Formação Acadêmica:</strong><br>• <span style="color:var(--color-purple-light)">FIAP</span>: CST Análise e Desenvolvimento de Sistemas (2025–2027) [Bolsa integral ENEM]<br>• <span style="color:var(--color-purple-light)">FATEC-SP</span>: Full-Stack Developer, Web Programming & Networking (2023)<br>• <span style="color:var(--color-purple-light)">Access International School</span>: Technical, Technical English (2023–2024)<br>• <span style="color:var(--color-purple-light)">ETEC</span>: Técnico em Logística (2023)<br>• <span style="color:var(--color-purple-light)">ETEC</span>: Técnico em Administração (2021–2023)',
+    cert: '<strong>Certificações & Badges Oficiais:</strong><br>• Google Cloud Computing Foundations: Cloud Computing Fundamentals (1x GCP)<br>• AWS CloudFormation & Interface de Linha de Comando (ILC / CLI) (1x AWS)<br>• COPILOT PRO (Inteligência Artificial)<br>• Agile Management with Scrum<br>• Managing Database & Formação Engenharia de Software<br>• Credly: <a href="https://www.credly.com/users/luan-chaves.a0599d43" target="_blank" style="color:var(--color-cyan)">credly.com/users/luan-chaves.a0599d43</a>',
+    skills: '<strong>Principais Competências:</strong><br>• Cloud & Infra: GCP, AWS, Azure, Linux Avançado, Bash Scripting<br>• Automação & IA: n8n, Evolution API, Zapier, Power Automate, Copilot Studio<br>• DevOps & CI/CD: Docker, Docker Compose, Git, GitHub Actions, Nginx<br>• Linguagens: Python, JavaScript, Node.js, AppleScript, HTML5/CSS3<br>• Observabilidade: Zabbix, Grafana, Telemetria<br>• Segurança & Redes: Fortinet, Cisco, Ubiquiti, MDM (Intune, JumpCloud, Jamf), CIS, NIST, LGPD',
+    contato: '<strong>Canais de Contato:</strong><br>• E-mail: <a href="mailto:luanchaves1011@gmail.com" style="color:var(--color-cyan)">luanchaves1011@gmail.com</a><br>• LinkedIn: <a href="https://www.linkedin.com/in/luanchaves10/" target="_blank" style="color:var(--color-cyan)">linkedin.com/in/luanchaves10</a><br>• WhatsApp: <a href="https://wa.me/5511949109180" target="_blank" style="color:var(--color-cyan)">+55 (11) 94910-9180</a><br>• GitHub: <a href="https://github.com/luanchaaves" target="_blank" style="color:var(--color-cyan)">github.com/luanchaaves</a><br>• Credly: <a href="https://www.credly.com/users/luan-chaves.a0599d43" target="_blank" style="color:var(--color-cyan)">credly.com/users/luan-chaves.a0599d43</a>',
+    status: '<span style="color:#10B981">✓ All Systems Operational</span> | Infraestrutura Cloud: GCP / AWS Ativas | Homologação: Porta 8088 Online',
     clear: 'CLEAR_ACTION'
   };
 
@@ -215,7 +218,7 @@ function initInteractiveTerminal() {
 
       const row = document.createElement('div');
       row.className = 'term-line';
-      row.innerHTML = `<span style="color:var(--color-purple-light)">luan@homelab:~$</span> <span style="color:#FFF">${cmd}</span>`;
+      row.innerHTML = `<span style="color:var(--color-purple-light)">luan@devops-core:~$</span> <span style="color:#FFF">${cmd}</span>`;
       history.appendChild(row);
 
       const respRow = document.createElement('div');
@@ -226,7 +229,7 @@ function initInteractiveTerminal() {
       if (commands[cmd]) {
         respRow.innerHTML = commands[cmd];
       } else {
-        respRow.innerHTML = `Comando não reconhecido: '${cmd}'. Digite <span style="color:var(--color-cyan)">'help'</span> para auxílio.`;
+        respRow.innerHTML = `Comando não reconhecido: '${cmd}'. Digite <span style="color:var(--color-cyan)">'help'</span> para a lista de comandos.`;
       }
 
       history.appendChild(respRow);

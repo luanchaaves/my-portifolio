@@ -1724,6 +1724,362 @@ section {
   }
 }
 
+/* --------------------------------------------------------------------------
+   Hero Badges & Trait Pills
+   -------------------------------------------------------------------------- */
+.hero-badges-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 26px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-main);
+  transition: var(--transition-smooth);
+}
+
+.hero-badge:hover {
+  border-color: var(--color-purple);
+  background: rgba(123, 97, 232, 0.1);
+  color: #FFF;
+}
+
+.hero-badge i {
+  color: var(--color-cyan);
+}
+
+.sobre-trait-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.trait-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(123, 97, 232, 0.08);
+  border: 1px solid rgba(123, 97, 232, 0.25);
+  color: var(--color-purple-light);
+}
+
+.trait-pill i {
+  color: #10B981;
+  font-size: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   Timeline Refinements (Bullet Lists & Location)
+   -------------------------------------------------------------------------- */
+.exp-loc {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+.exp-loc i {
+  color: var(--color-purple);
+  margin-right: 3px;
+}
+
+.exp-header-inline {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.exp-bullet-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exp-bullet-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.exp-bullet-list li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--color-cyan);
+  font-size: 0.85rem;
+}
+
+.marker-bullet.current-job {
+  background: #10B981;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.7);
+}
+
+/* --------------------------------------------------------------------------
+   05 / FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES
+   -------------------------------------------------------------------------- */
+.section-formacao {
+  padding: 100px 0;
+  border-top: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at 80% 20%, rgba(123, 97, 232, 0.04) 0%, transparent 60%);
+}
+
+.academic-cert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .academic-cert-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+.col-header-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.col-icon {
+  font-size: 1.4rem;
+  color: var(--color-cyan);
+}
+
+.col-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.academic-cards-list, .cert-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.academic-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 20px 22px;
+  transition: var(--transition-smooth);
+}
+
+.academic-card:hover {
+  border-color: var(--border-active);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.acad-period {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-cyan);
+  margin-bottom: 6px;
+  letter-spacing: 0.08em;
+}
+
+.acad-degree {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.acad-school {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.acad-note {
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  line-height: 1.4;
+  margin-top: 6px;
+}
+
+.text-gold { color: #F59E0B; }
+.text-orange { color: #FF9900; }
+.text-green { color: #10B981; }
+
+.cert-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: var(--transition-smooth);
+}
+
+.cert-card:hover {
+  border-color: var(--color-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cert-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.cert-info {
+  flex: 1;
+}
+
+.cert-title {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.cert-issuer {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.credly-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(123, 97, 232, 0.15) 0%, rgba(0, 200, 224, 0.1) 100%);
+  border: 1px solid rgba(123, 97, 232, 0.35);
+  border-radius: 12px;
+  padding: 16px 20px;
+  text-decoration: none;
+  color: var(--text-main);
+  transition: var(--transition-smooth);
+}
+
+.credly-banner:hover {
+  border-color: var(--color-cyan);
+  box-shadow: 0 0 25px rgba(0, 200, 224, 0.2);
+  transform: translateY(-2px);
+}
+
+.credly-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.credly-content i {
+  font-size: 1.5rem;
+  color: #F59E0B;
+}
+
+.credly-content strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #FFF;
+}
+
+.credly-content span {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.languages-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 6px;
+}
+
+.lang-heading {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-heading i {
+  color: var(--color-purple);
+}
+
+.lang-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.lang-item {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+}
+
+.lang-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.lang-level {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+}
+
+.highlight-card {
+  border-color: rgba(123, 97, 232, 0.4) !important;
+  background: rgba(123, 97, 232, 0.08) !important;
+}
+
+.highlight-card:hover {
+  border-color: var(--color-purple) !important;
+  box-shadow: 0 10px 30px rgba(123, 97, 232, 0.25) !important;
+}
+
 /* Prefers Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
