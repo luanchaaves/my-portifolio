@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proposta C — Creative Engineering | Luan Chaves</title>
+    <meta name="description" content="Proposta C: Direção Artística Creative Engineering para o portfólio de Luan Chaves — Orbiting Tech & Interactive Canvas." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Bootstrap Icons & DevIcons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="proposta-c.css" />
+  </head>
+  <body class="creative-theme">
+    <!-- Floating Proposal Switcher Banner -->
+    <nav class="proposal-switcher-bar" aria-label="Seletor de Propostas de Direção Artística">
+      <div class="switcher-content">
+        <span class="switcher-label"><i class="bi bi-palette2"></i> DIREÇÃO ARTÍSTICA:</span>
+        <div class="switcher-buttons">
+          <a href="proposta-a.html" class="switch-btn" title="Proposta A: Tipografia monumental, fotografia integrada, minimalismo de luxo">Proposta A <span class="badge-tag">Editorial</span></a>
+          <a href="proposta-b.html" class="switch-btn" title="Proposta B: Atmosfera imersiva, iluminação cinematográfica, profundidade">Proposta B <span class="badge-tag">Cinematic</span></a>
+          <a href="proposta-c.html" class="switch-btn active" title="Proposta C: Composição experimental, órbitas interativas, brutalismo tecnológico">Proposta C <span class="badge-tag">Creative</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Interactive Canvas Grid Background -->
+    <div class="creative-grid-bg" aria-hidden="true"></div>
+
+    <!-- Creative Top Navbar -->
+    <header class="creative-header">
+      <div class="creative-container header-box">
+        <div class="creative-brand">
+          <span class="terminal-symbol">$&gt;</span>
+          <span class="brand-name">LUAN_CHAVES.io</span>
+          <span class="version-tag">v2.5</span>
+        </div>
+
+        <nav class="creative-nav" aria-label="Navegação Principal">
+          <a href="#inicio" class="c-nav-link active">// Início</a>
+          <a href="#sobre" class="c-nav-link">// Sobre</a>
+          <a href="#stack-orbit" class="c-nav-link">// Tech Orbit</a>
+          <a href="#cases" class="c-nav-link">// Cases</a>
+          <a href="#contato" class="c-nav-link">// Contato</a>
+        </nav>
+
+        <a href="#contato" class="btn-creative-contact">
+          <span>CONNECT()</span>
+          <i class="bi bi-arrow-right-short"></i>
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ======================================================================
+           HERO SECTION — INTERACTIVE TECH ORBIT CANVAS (Inspired by Ref 2)
+           ====================================================================== -->
+      <section class="creative-hero" id="inicio">
+        <div class="creative-container hero-split">
+          <!-- Left Text Block -->
+          <div class="creative-intro">
+            <div class="status-chip">
+              <span class="blink-dot"></span>
+              <span>INFRASTRUCTURE ARCHITECT // DEVOPS</span>
+            </div>
+
+            <h1 class="creative-main-title">
+              ORQUESTRANDO <br />
+              <span class="text-gradient">NUVEM, LINUX</span> <br />
+              & TELEMETRIA.
+            </h1>
+
+            <p class="creative-lead">
+              Transformando arquiteturas complexas em sistemas resilientes, seguros e automatizados. Interaja com o ecossistema tecnológico conectado ao meu perfil ao lado.
+            </p>
+
+            <div class="creative-actions">
+              <a href="#cases" class="btn-primary-creative">
+                <i class="bi bi-folder-fill"></i>
+                <span>Explorar Trabalhos</span>
+              </a>
+              <a href="#stack-orbit" class="btn-secondary-creative">
+                <i class="bi bi-diagram-3-fill"></i>
+                <span>Ver Conexões Técnicas</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Interactive Orbit Canvas -->
+          <div class="creative-orbit-stage" id="orbit-stage">
+            <!-- Central Node (Luan Photo) -->
+            <div class="central-core-node" id="central-node">
+              <div class="core-glow" aria-hidden="true"></div>
+              <img
+                src="imagens/luan-chaves.png"
+                alt="Luan Chaves — DevOps Core"
+                class="central-photo"
+                fetchpriority="high"
+              />
+              <div class="core-label">LUAN CHAVES // CORE</div>
+            </div>
+
+            <!-- Orbiting Interactive Technology Nodes (Ref 2 Inspiration) -->
+            <div class="orbit-node node-gcp" data-tech="Google Cloud Platform" style="--angle: 0deg;">
+              <i class="devicon-googlecloud-plain colored"></i>
+              <span>GCP</span>
+            </div>
+
+            <div class="orbit-node node-k8s" data-tech="Kubernetes & Clusters" style="--angle: 45deg;">
+              <i class="devicon-kubernetes-plain colored"></i>
+              <span>K8s</span>
+            </div>
+
+            <div class="orbit-node node-docker" data-tech="Docker Containers" style="--angle: 90deg;">
+              <i class="devicon-docker-plain colored"></i>
+              <span>Docker</span>
+            </div>
+
+            <div class="orbit-node node-linux" data-tech="Linux Server & Enterprise" style="--angle: 135deg;">
+              <i class="devicon-linux-plain colored"></i>
+              <span>Linux</span>
+            </div>
+
+            <div class="orbit-node node-actions" data-tech="GitHub Actions CI/CD" style="--angle: 180deg;">
+              <i class="devicon-githubactions-plain colored"></i>
+              <span>CI/CD</span>
+            </div>
+
+            <div class="orbit-node node-grafana" data-tech="Grafana Enterprise Dashboards" style="--angle: 225deg;">
+              <i class="devicon-grafana-plain colored"></i>
+              <span>Grafana</span>
+            </div>
+
+            <div class="orbit-node node-zabbix" data-tech="Zabbix 24/7 Monitoring" style="--angle: 270deg;">
+              <i class="bi bi-activity text-cyan"></i>
+              <span>Zabbix</span>
+            </div>
+
+            <div class="orbit-node node-azure" data-tech="Microsoft Azure Infrastructure" style="--angle: 315deg;">
+              <i class="devicon-azure-plain colored"></i>
+              <span>Azure</span>
+            </div>
+
+            <!-- SVG Animated Connection Curves -->
+            <svg class="orbit-svg-cables" id="orbit-svg" aria-hidden="true">
+              <!-- Dynamically drawn by JavaScript -->
+            </svg>
+          </div>
+        </div>
+
+        <!-- Selected Tech Banner -->
+        <div class="creative-container">
+          <div class="tech-tooltip-display" id="tech-tooltip-display">
+            <span class="tt-label">NÓ SELECIONADO:</span>
+            <span class="tt-value" id="tt-value">Passe o cursor sobre os nós da órbita para inspecionar</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           ABOUT SECTION — BRUTALIST METRICS & TRAJECTORY
+           ====================================================================== -->
+      <section class="creative-section" id="sobre">
+        <div class="creative-container">
+          <div class="c-section-header">
+            <span class="c-index">// 01_ABOUT_CORE</span>
+            <h2 class="c-title">Base Sólida em Infraestrutura & Evolução Cloud</h2>
+          </div>
+
+          <div class="c-about-grid">
+            <div class="c-about-box">
+              <h3 class="c-box-title">Graduação FIAP</h3>
+              <p>Formado em Análise e Desenvolvimento de Sistemas pela FIAP, aliando fundamentos sólidos de desenvolvimento de software à engenharia de infraestrutura moderna.</p>
+            </div>
+            <div class="c-about-box">
+              <h3 class="c-box-title">Eletromidia DevOps</h3>
+              <p>Atuação em esteiras automatizadas, sustentação de ambientes em escala e observabilidade 24/7 com Zabbix e Grafana para mídia out-of-home.</p>
+            </div>
+            <div class="c-about-box">
+              <h3 class="c-box-title">Redes & Segurança</h3>
+              <p>Experiência prática com firewalls Fortinet FortiGate, segmentação de redes, VPNs corporativas e proteção de borda com Cloudflare.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           PROJECTS SECTION — ASYMMETRIC CREATIVE GRID
+           ====================================================================== -->
+      <section class="creative-section dark-layer" id="cases">
+        <div class="creative-container">
+          <div class="c-section-header">
+            <span class="c-index">// 02_ENGINEERING_CASES</span>
+            <h2 class="c-title">Projetos & Arquiteturas Implementadas</h2>
+          </div>
+
+          <div class="c-cases-grid">
+            <!-- Case 1 -->
+            <div class="c-case-card featured-wide">
+              <div class="c-case-img-wrap">
+                <img src="imagens/eventmaster-erp.png" alt="AutoDetail ERP" loading="lazy" />
+              </div>
+              <div class="c-case-info">
+                <span class="c-tag">ENTERPRISE SAAS</span>
+                <h3>AutoDetail ERP — Studio Edition</h3>
+                <p>Plataforma corporativa com arquitetura em containers Docker, Nginx e PostgreSQL. Automação de testes e deploy contínuo.</p>
+                <div class="c-tech-list">
+                  <span>Docker</span>
+                  <span>Node.js</span>
+                  <span>PostgreSQL</span>
+                  <span>GitHub Actions</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case 2 -->
+            <div class="c-case-card">
+              <div class="c-case-img-wrap">
+                <img src="imagens/roboled-site.png" alt="RoboLed Partner" loading="lazy" />
+              </div>
+              <div class="c-case-info">
+                <span class="c-tag">ECOSYSTEM</span>
+                <h3>RoboLed Partner</h3>
+                <p>Ecossistema de gestão em GCP com Cloudflare Edge e telemetria em tempo real.</p>
+                <div class="c-tech-list">
+                  <span>GCP</span>
+                  <span>Cloudflare</span>
+                  <span>Linux</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case 3 -->
+            <div class="c-case-card">
+              <div class="c-case-img-wrap">
+                <img src="imagens/sistema-financeiro.svg" alt="DevOps Homelab" loading="lazy" />
+              </div>
+              <div class="c-case-info">
+                <span class="c-tag">HOMELAB</span>
+                <h3>DevOps Lab & Telemetria</h3>
+                <p>Virtualização Proxmox VE, Zabbix 7.0 e Grafana com túneis Cloudflare Zero-Trust.</p>
+                <div class="c-tech-list">
+                  <span>Proxmox</span>
+                  <span>Zabbix</span>
+                  <span>Grafana</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CONTACT SECTION
+           ====================================================================== -->
+      <section class="creative-section" id="contato">
+        <div class="creative-container">
+          <div class="c-contact-container">
+            <span class="c-index">// 03_INITIATE_CONTACT</span>
+            <h2 class="c-contact-title">Pronto para acelerar sua infraestrutura?</h2>
+            
+            <div class="c-contact-btns">
+              <a href="mailto:contato@luanchaves.com.br" class="btn-primary-creative">
+                <i class="bi bi-terminal-fill"></i>
+                <span>contato@luanchaves.com.br</span>
+              </a>
+              <a href="https://wa.me/5511993478952" target="_blank" rel="noopener noreferrer" class="btn-secondary-creative">
+                <i class="bi bi-whatsapp"></i>
+                <span>WhatsApp: (11) 99347-8952</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="creative-footer">
+      <div class="creative-container footer-row">
+        <span>© 2026 Luan Chaves // SysAdmin & Cloud Architect</span>
+        <span class="tag-c">Proposta Visual C — Creative Engineering</span>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="proposta-c.js"></script>
+  </body>
+</html>

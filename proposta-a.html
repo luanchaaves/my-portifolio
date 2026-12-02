@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proposta A — Editorial Premium | Luan Chaves</title>
+    <meta name="description" content="Proposta A: Direção Artística Editorial Premium para o portfólio de Luan Chaves — DevOps Engineer & Cloud Architect." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Bootstrap Icons & DevIcons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="proposta-a.css" />
+  </head>
+  <body class="editorial-theme">
+    <!-- Floating Proposal Switcher Banner -->
+    <nav class="proposal-switcher-bar" aria-label="Seletor de Propostas de Direção Artística">
+      <div class="switcher-content">
+        <span class="switcher-label"><i class="bi bi-palette2"></i> DIREÇÃO ARTÍSTICA:</span>
+        <div class="switcher-buttons">
+          <a href="proposta-a.html" class="switch-btn active" title="Proposta A: Tipografia monumental, fotografia integrada, minimalismo de luxo">Proposta A <span class="badge-tag">Editorial</span></a>
+          <a href="proposta-b.html" class="switch-btn" title="Proposta B: Atmosfera imersiva, iluminação cinematográfica, profundidade">Proposta B <span class="badge-tag">Cinematic</span></a>
+          <a href="proposta-c.html" class="switch-btn" title="Proposta C: Composição experimental, órbitas interativas, brutalismo tecnológico">Proposta C <span class="badge-tag">Creative</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-follower" id="custom-cursor-follower" aria-hidden="true"></div>
+
+    <!-- Luxury Top Navbar -->
+    <header class="editorial-header">
+      <div class="editorial-container header-inner">
+        <a href="#inicio" class="editorial-brand">
+          <img src="imagens/logo-transparent.png" alt="Luan Chaves Logo" class="brand-mark" width="32" height="32" />
+          <span class="brand-text">LUAN CHAVES</span>
+        </a>
+
+        <nav class="editorial-nav" aria-label="Navegação Principal">
+          <ul class="nav-list">
+            <li><a href="#inicio" class="nav-item active">Início</a></li>
+            <li><a href="#sobre" class="nav-item">Sobre</a></li>
+            <li><a href="#experiencia" class="nav-item">Trajetória</a></li>
+            <li><a href="#projetos" class="nav-item">Trabalhos</a></li>
+            <li><a href="#contato" class="nav-item">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-action">
+          <span class="status-indicator">
+            <span class="status-ping"></span>
+            Disponível para Projetos
+          </span>
+          <a href="#contato" class="editorial-cta-btn">
+            <span>Iniciar Conversa</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ======================================================================
+           HERO SECTION — EDITORIAL MONUMENTAL
+           ====================================================================== -->
+      <section class="editorial-hero" id="inicio">
+        <div class="hero-backdrop-text" aria-hidden="true">ARCHITECT</div>
+
+        <div class="editorial-container hero-grid">
+          <!-- Left Column: Typography & Positioning -->
+          <div class="hero-left">
+            <div class="hero-category-tag">
+              <span class="rule-line"></span>
+              <span>DevOps Engineer & Cloud Architect</span>
+            </div>
+
+            <h1 class="monumental-heading">
+              <span class="heading-line line-1">CONSTRUINDO</span>
+              <span class="heading-line line-2 italic-serif">SISTEMAS</span>
+              <span class="heading-line line-3">RESILIENTES.</span>
+            </h1>
+
+            <p class="hero-statement">
+              Arquiteto de infraestrutura em nuvem, automação contínua e observabilidade corporativa. Projetando ecossistemas digitais de alta disponibilidade e performance internacional.
+            </p>
+
+            <div class="hero-action-row">
+              <a href="#projetos" class="btn-editorial-primary">
+                <span>Ver Projetos Selecionados</span>
+                <i class="bi bi-arrow-down-right"></i>
+              </a>
+              <div class="hero-meta-badge">
+                <span class="meta-label">Localização</span>
+                <span class="meta-val">São Paulo · Brasil</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Massive Integrated Portrait -->
+          <div class="hero-right">
+            <div class="portrait-stage">
+              <div class="portrait-ambient-glow" aria-hidden="true"></div>
+              <div class="portrait-canvas">
+                <img
+                  src="imagens/luan-chaves.png"
+                  alt="Luan Chaves — DevOps Engineer & Cloud Architect"
+                  class="portrait-integrated-photo"
+                  id="editorial-hero-photo"
+                  fetchpriority="high"
+                />
+                <div class="portrait-editorial-overlay" aria-hidden="true"></div>
+              </div>
+
+              <!-- Minimal Floating Typography Stamp -->
+              <div class="editorial-stamp" aria-hidden="true">
+                <div class="stamp-inner">
+                  <span class="stamp-year">2026</span>
+                  <span class="stamp-sub">PORTFOLIO</span>
+                  <span class="stamp-loc">SP · BR</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Bottom Marquee / Tech Strip -->
+        <div class="editorial-marquee-wrap">
+          <div class="marquee-track">
+            <span>GOOGLE CLOUD PLATFORM</span>
+            <span class="separator">✦</span>
+            <span>MICROSOFT AZURE</span>
+            <span class="separator">✦</span>
+            <span>AMAZON WEB SERVICES</span>
+            <span class="separator">✦</span>
+            <span>KUBERNETES & DOCKER</span>
+            <span class="separator">✦</span>
+            <span>CI/CD AUTOMATION</span>
+            <span class="separator">✦</span>
+            <span>ZABBIX & GRAFANA 24/7</span>
+            <span class="separator">✦</span>
+            <span>LINUX INFRASTRUCTURE</span>
+            <span class="separator">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           ABOUT SECTION — EDITORIAL STORYTELLING
+           ====================================================================== -->
+      <section class="editorial-section" id="sobre">
+        <div class="editorial-container">
+          <div class="section-title-wrap">
+            <span class="section-num">01 / SOBRE</span>
+            <h2 class="editorial-heading">Visão & Prática de Engenharia</h2>
+          </div>
+
+          <div class="about-editorial-grid">
+            <div class="about-col-left">
+              <p class="lead-quote">
+                "Infraestrutura de software não é apenas sobre servidores ou nuvem — é sobre garantir a continuidade, a velocidade e a segurança do negócio em escala global."
+              </p>
+              <div class="about-signature-block">
+                <span class="sig-name">Luan Chaves</span>
+                <span class="sig-role">DevOps Engineer · FIAP Alumni</span>
+              </div>
+            </div>
+
+            <div class="about-col-right">
+              <div class="editorial-text-body">
+                <p>
+                  Com sólida formação técnica e experiência comprovada em infraestrutura Linux, redes empresariais e arquitetura multi-cloud (GCP, Azure, AWS), atuo na concepção e sustentação de esteiras de entrega contínua, observabilidade proativa e governança de ambientes de alta criticidade.
+                </p>
+                <p>
+                  Minha abordagem une o rigor da engenharia de confiabilidade (SRE) com a agilidade de desenvolvimento de software, entregando soluções robustas, documentadas e mensuráveis.
+                </p>
+              </div>
+
+              <div class="editorial-pillars-grid">
+                <div class="pillar-item">
+                  <span class="pillar-number">01</span>
+                  <h3 class="pillar-title">Multi-Cloud & Resiliência</h3>
+                  <p class="pillar-desc">Arquitetura de ambientes escaláveis em GCP, Azure e AWS com foco em tolerância a falhas e otimização de custos.</p>
+                </div>
+                <div class="pillar-item">
+                  <span class="pillar-number">02</span>
+                  <h3 class="pillar-title">Automação Contínua</h3>
+                  <p class="pillar-desc">Esteiras CI/CD seguras com GitHub Actions, containers Docker multi-stage e provisionamento automatizado.</p>
+                </div>
+                <div class="pillar-item">
+                  <span class="pillar-number">03</span>
+                  <h3 class="pillar-title">Telemetria & 24/7 Ops</h3>
+                  <p class="pillar-desc">Monitoramento abrangente com Zabbix, dashboards analíticos no Grafana e segurança perimetral com Fortinet FortiGate.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           FEATURED PROJECTS — STUDIO CASE STUDIES
+           ====================================================================== -->
+      <section class="editorial-section dark-alt" id="projetos">
+        <div class="editorial-container">
+          <div class="section-title-wrap">
+            <span class="section-num">02 / TRABALHOS SELECIONADOS</span>
+            <h2 class="editorial-heading">Estudos de Caso & Engenharia</h2>
+          </div>
+
+          <!-- Project Showcase 01: AutoDetail ERP -->
+          <article class="editorial-project-showcase">
+            <div class="project-showcase-visual">
+              <img src="imagens/eventmaster-erp.png" alt="AutoDetail ERP — Studio Edition" class="project-large-img" loading="lazy" />
+              <div class="project-visual-tag">ENTERPRISE PLATFORM</div>
+            </div>
+            <div class="project-showcase-info">
+              <div class="project-meta-row">
+                <span class="project-index">01</span>
+                <span class="project-category">Cloud ERP & SaaS Architecture</span>
+              </div>
+              <h3 class="project-main-title">AutoDetail ERP — Studio Edition</h3>
+              <p class="project-editorial-desc">
+                Ecossistema corporativo completo de gestão para centros de estética automotiva de alto padrão. Arquitetado com separação em camadas, alta disponibilidade em nuvem, controle de permissões por perfil, pipeline automatizado e zero downtime em deploys.
+              </p>
+              <div class="project-tech-pills">
+                <span>Docker</span>
+                <span>Node.js / Express</span>
+                <span>PostgreSQL</span>
+                <span>Nginx Reverse Proxy</span>
+                <span>GitHub Actions</span>
+              </div>
+              <div class="project-links-row">
+                <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="link-editorial">
+                  <span>Explorar Arquitetura</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Showcase 02: RoboLed Partner -->
+          <article class="editorial-project-showcase layout-reversed">
+            <div class="project-showcase-visual">
+              <img src="imagens/roboled-site.png" alt="RoboLed Partner" class="project-large-img" loading="lazy" />
+              <div class="project-visual-tag">ECOSYSTEM & ROBOTICS</div>
+            </div>
+            <div class="project-showcase-info">
+              <div class="project-meta-row">
+                <span class="project-index">02</span>
+                <span class="project-category">Digital Infrastructure & Systems</span>
+              </div>
+              <h3 class="project-main-title">RoboLed Partner — Ecossistema Integrado</h3>
+              <p class="project-editorial-desc">
+                Infraestrutura de gestão, portal de parceiros e automação de operações para a rede de entretenimento robótico. Integrado com monitoramento em tempo real, alta fidelidade visual e tempo de resposta inferior a 50ms na borda.
+              </p>
+              <div class="project-tech-pills">
+                <span>Google Cloud Platform</span>
+                <span>Cloudflare Edge</span>
+                <span>Linux Ubuntu Server</span>
+                <span>Zabbix Telemetry</span>
+              </div>
+              <div class="project-links-row">
+                <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="link-editorial">
+                  <span>Ver Detalhes do Projeto</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Showcase 03: DevOps Home Lab -->
+          <article class="editorial-project-showcase">
+            <div class="project-showcase-visual">
+              <img src="imagens/sistema-financeiro.svg" alt="DevOps Home Lab & Telemetria" class="project-large-img" loading="lazy" />
+              <div class="project-visual-tag">INFRASTRUCTURE LAB</div>
+            </div>
+            <div class="project-showcase-info">
+              <div class="project-meta-row">
+                <span class="project-index">03</span>
+                <span class="project-category">Homelab · Virtualization & Telemetry</span>
+              </div>
+              <h3 class="project-main-title">DevOps Home Lab & Telemetria 24/7</h3>
+              <p class="project-editorial-desc">
+                Ambiente físico de virtualização e staging corporativo baseado em Proxmox VE, cluster de containers Docker, túneis seguros Cloudflare Zero-Trust e instrumentação contínua de métricas com Zabbix Agent e dashboards Grafana.
+              </p>
+              <div class="project-tech-pills">
+                <span>Proxmox VE</span>
+                <span>Zabbix 7.0</span>
+                <span>Grafana Enterprise</span>
+                <span>Cloudflare Tunnels</span>
+                <span>Fortinet FortiGate</span>
+              </div>
+              <div class="project-links-row">
+                <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="link-editorial">
+                  <span>Conhecer Estrutura do Lab</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           EXPERIENCE SECTION — EDITORIAL TIMELINE
+           ====================================================================== -->
+      <section class="editorial-section" id="experiencia">
+        <div class="editorial-container">
+          <div class="section-title-wrap">
+            <span class="section-num">03 / CARREIRA</span>
+            <h2 class="editorial-heading">Trajetória & Experiência</h2>
+          </div>
+
+          <div class="editorial-timeline">
+            <!-- Experience Item 1 -->
+            <div class="timeline-row">
+              <div class="time-period">2024 — PRESENTE</div>
+              <div class="time-company">
+                <h3 class="company-name">Eletromidia</h3>
+                <span class="company-role">DevOps Engineer</span>
+              </div>
+              <div class="time-content">
+                <p>
+                  Atuação em esteiras automatizadas de CI/CD, gestão de clusters de serviços, sustentação de infraestrutura em nuvem e implementação de telemetria avançada para operações de grande escala em mídia digital out-of-home.
+                </p>
+                <div class="time-tags">
+                  <span>Cloud Computing</span>
+                  <span>CI/CD Pipelines</span>
+                  <span>Linux Server</span>
+                  <span>Observabilidade</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience Item 2 -->
+            <div class="timeline-row">
+              <div class="time-period">2023 — 2024</div>
+              <div class="time-company">
+                <h3 class="company-name">Pravaler</h3>
+                <span class="company-role">DevOps & Automação</span>
+              </div>
+              <div class="time-content">
+                <p>
+                  Automação de processos operacionais, sustentação de ambientes em nuvem, configuração de rotinas de monitoramento e auxílio em migrações e auditorias de infraestrutura fintech.
+                </p>
+                <div class="time-tags">
+                  <span>Cloud Infrastructure</span>
+                  <span>Docker</span>
+                  <span>Zabbix</span>
+                  <span>Grafana</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience Item 3 -->
+            <div class="timeline-row">
+              <div class="time-period">2021 — 2023</div>
+              <div class="time-company">
+                <h3 class="company-name">Loggi</h3>
+                <span class="company-role">Analista de Infraestrutura de TI</span>
+              </div>
+              <div class="time-content">
+                <p>
+                  Administração de redes corporativas com Fortinet FortiGate, servidores Linux, switches, pontos de acesso e suporte avançado a operações logísticas de alta criticidade.
+                </p>
+                <div class="time-tags">
+                  <span>Linux Systems</span>
+                  <span>Fortinet FortiGate</span>
+                  <span>Redes & VPN</span>
+                  <span>Virtualização</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CONTACT SECTION — HIGH-IMPACT CALL TO ACTION
+           ====================================================================== -->
+      <section class="editorial-section dark-alt" id="contato">
+        <div class="editorial-container">
+          <div class="contact-editorial-box">
+            <span class="contact-overhead">VAMOS CONVERSAR?</span>
+            <h2 class="contact-monumental-heading">Pronto para elevar a engenharia da sua operação.</h2>
+            <p class="contact-subtext">
+              Disponível para novos desafios estratégicos em DevOps, arquitetura de nuvem, automação de infraestrutura e projetos de alta criticidade.
+            </p>
+
+            <div class="contact-actions-grid">
+              <a href="mailto:contato@luanchaves.com.br" class="contact-cta-primary">
+                <span>contato@luanchaves.com.br</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="https://wa.me/5511993478952" target="_blank" rel="noopener noreferrer" class="contact-cta-secondary">
+                <i class="bi bi-whatsapp"></i>
+                <span>WhatsApp: (11) 99347-8952</span>
+              </a>
+            </div>
+
+            <div class="contact-social-row">
+              <a href="https://www.linkedin.com/in/luanchaves10/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <i class="bi bi-linkedin"></i> LinkedIn
+              </a>
+              <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <i class="bi bi-github"></i> GitHub
+              </a>
+              <a href="https://luanchaves.com.br/" class="social-pill">
+                <i class="bi bi-globe"></i> luanchaves.com.br
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Minimal Footer -->
+    <footer class="editorial-footer">
+      <div class="editorial-container footer-flex">
+        <div class="footer-left">
+          <span>© 2026 Luan Chaves. Todos os direitos reservados.</span>
+        </div>
+        <div class="footer-right">
+          <span class="footer-tag">Proposta Visual A — Editorial Premium</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="proposta-a.js"></script>
+  </body>
+</html>

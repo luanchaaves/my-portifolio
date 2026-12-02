@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proposta B — Cinematic Developer | Luan Chaves</title>
+    <meta name="description" content="Proposta B: Direção Artística Cinematic Developer para o portfólio de Luan Chaves — DevOps & Cloud Systems Architect." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Bootstrap Icons & DevIcons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="proposta-b.css" />
+  </head>
+  <body class="cinematic-theme">
+    <!-- Floating Proposal Switcher Banner -->
+    <nav class="proposal-switcher-bar" aria-label="Seletor de Propostas de Direção Artística">
+      <div class="switcher-content">
+        <span class="switcher-label"><i class="bi bi-palette2"></i> DIREÇÃO ARTÍSTICA:</span>
+        <div class="switcher-buttons">
+          <a href="proposta-a.html" class="switch-btn" title="Proposta A: Tipografia monumental, fotografia integrada, minimalismo de luxo">Proposta A <span class="badge-tag">Editorial</span></a>
+          <a href="proposta-b.html" class="switch-btn active" title="Proposta B: Atmosfera imersiva, iluminação cinematográfica, profundidade">Proposta B <span class="badge-tag">Cinematic</span></a>
+          <a href="proposta-c.html" class="switch-btn" title="Proposta C: Composição experimental, órbitas interativas, brutalismo tecnológico">Proposta C <span class="badge-tag">Creative</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Dynamic Mouse Spotlight Aura -->
+    <div class="cinematic-spotlight" id="cinematic-spotlight" aria-hidden="true"></div>
+
+    <!-- Background Atmospheric Grid & Light Beams -->
+    <div class="cinematic-backdrop-lines" aria-hidden="true"></div>
+
+    <!-- Cinematic Navbar -->
+    <header class="cinematic-header">
+      <div class="cinematic-container header-inner">
+        <a href="#inicio" class="cinematic-brand">
+          <span class="brand-monogram">LC</span>
+          <div class="brand-info">
+            <span class="brand-name">LUAN CHAVES</span>
+            <span class="brand-sub">Systems & Cloud Architect</span>
+          </div>
+        </a>
+
+        <nav class="cinematic-nav" aria-label="Navegação Principal">
+          <ul class="nav-links">
+            <li><a href="#inicio" class="cinematic-link active">01. Início</a></li>
+            <li><a href="#sobre" class="cinematic-link">02. Sobre</a></li>
+            <li><a href="#projetos" class="cinematic-link">03. Projetos</a></li>
+            <li><a href="#carreira" class="cinematic-link">04. Carreira</a></li>
+            <li><a href="#contato" class="cinematic-link">05. Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <a href="#contato" class="cinematic-btn-glow">
+            <span class="btn-text">Falar com Luan</span>
+            <span class="btn-glow-aura"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ======================================================================
+           CINEMATIC HERO SECTION
+           ====================================================================== -->
+      <section class="cinematic-hero" id="inicio">
+        <div class="cinematic-container hero-wrapper">
+          <!-- Text Content -->
+          <div class="hero-content">
+            <div class="hero-pill-badge">
+              <span class="live-dot"></span>
+              <span>ENG DEVOPS & INFRAESTRUTURA</span>
+            </div>
+
+            <h1 class="cinematic-title">
+              <span class="title-row">ARQUITETANDO</span>
+              <span class="title-row glow-cyan">INFRAESTRUTURA</span>
+              <span class="title-row">& AUTOMAÇÃO.</span>
+            </h1>
+
+            <p class="cinematic-sub">
+              Especialista em orquestração multi-cloud, resiliência de sistemas distribuídos e esteiras CI/CD de alta velocidade. Transformando complexidade em confiabilidade contínua.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projetos" class="btn-cinema-main">
+                <span>Explorar Projetos</span>
+                <i class="bi bi-play-circle-fill"></i>
+              </a>
+              <a href="#sobre" class="btn-cinema-ghost">
+                <span>Conhecer Perfil</span>
+                <i class="bi bi-chevron-down"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Integrated Cinematic Visual -->
+          <div class="hero-visual-stage">
+            <div class="visual-glow-sphere" aria-hidden="true"></div>
+            <div class="photo-frameless-wrap">
+              <img
+                src="imagens/luan-chaves.png"
+                alt="Luan Chaves — DevOps & Systems Architect"
+                class="photo-cinematic"
+                id="cinematic-hero-img"
+                fetchpriority="high"
+              />
+              <div class="photo-cinematic-mask" aria-hidden="true"></div>
+            </div>
+
+            <!-- Cinematic Corner HUD Accents -->
+            <div class="hud-accent hud-tl" aria-hidden="true">
+              <span class="hud-code">SYS_STATUS // ONLINE</span>
+            </div>
+            <div class="hud-accent hud-br" aria-hidden="true">
+              <span class="hud-code">SAO PAULO // BR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cinematic Live Stats Bar -->
+        <div class="cinematic-container">
+          <div class="cinematic-stats-strip">
+            <div class="stat-unit">
+              <span class="stat-big">5+</span>
+              <span class="stat-desc">Anos de Vivência em TI & Infraestrutura</span>
+            </div>
+            <div class="stat-unit">
+              <span class="stat-big">GCP · AZURE · AWS</span>
+              <span class="stat-desc">Domínio Multi-Cloud & Containers</span>
+            </div>
+            <div class="stat-unit">
+              <span class="stat-big">24/7</span>
+              <span class="stat-desc">Telemetria Ativa Zabbix & Grafana</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CINEMATIC ABOUT SECTION
+           ====================================================================== -->
+      <section class="cinematic-section" id="sobre">
+        <div class="cinematic-container">
+          <div class="cinema-section-head">
+            <span class="cinema-tag">02 / VISÃO GERAL</span>
+            <h2 class="cinema-heading">Engenharia de Software, Nuvem & DevOps</h2>
+          </div>
+
+          <div class="cinema-about-layout">
+            <div class="cinema-about-left">
+              <p class="cinema-highlight-text">
+                "A excelência operacional nasce da disciplina na arquitetura e da automação obsessiva de processos críticos."
+              </p>
+              <div class="cinema-credential-card">
+                <i class="bi bi-mortarboard-fill text-cyan"></i>
+                <div>
+                  <strong>FIAP — Análise e Desenvolvimento de Sistemas</strong>
+                  <span>Graduação em Tecnologia e Metodologias Ágeis</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cinema-about-right">
+              <p class="body-p">
+                Minha trajetória combina o conhecimento profundo de redes corporativas (Fortinet FortiGate, VPNs, switches), virtualização Linux e Proxmox VE com a evolução contínua para arquiteturas modernas de nuvem pública (GCP, Azure, AWS) e automação de entrega via GitHub Actions e Docker.
+              </p>
+              <p class="body-p">
+                Atualmente na Eletromidia, participo ativamente da sustentação de ambientes de missão crítica, observabilidade de ponta a ponta e otimização de fluxos DevOps.
+              </p>
+
+              <div class="cinema-focus-grid">
+                <div class="focus-box">
+                  <i class="bi bi-cloud-check-fill"></i>
+                  <h4>Multi-Cloud Architecture</h4>
+                  <p>Dimensionamento de arquiteturas seguras, econômicas e redundantes.</p>
+                </div>
+                <div class="focus-box">
+                  <i class="bi bi-cpu-fill"></i>
+                  <h4>Automação CI/CD</h4>
+                  <p>Pipelines automatizados de build, teste e deploy com zero downtime.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CINEMATIC PROJECTS SECTION (3D Tilt Case Studies)
+           ====================================================================== -->
+      <section class="cinematic-section bg-darker" id="projetos">
+        <div class="cinematic-container">
+          <div class="cinema-section-head">
+            <span class="cinema-tag">03 / PROJETOS SELECIONADOS</span>
+            <h2 class="cinema-heading">Cases de Arquitetura & Implementação</h2>
+          </div>
+
+          <div class="cinema-projects-stack">
+            <!-- Project 1: AutoDetail ERP -->
+            <div class="cinema-project-card" data-tilt>
+              <div class="card-visual-side">
+                <img src="imagens/eventmaster-erp.png" alt="AutoDetail ERP" class="card-screenshot" loading="lazy" />
+                <div class="card-glow-overlay"></div>
+              </div>
+              <div class="card-info-side">
+                <div class="card-header-badge">
+                  <span class="badge-num">CASE 01</span>
+                  <span class="badge-type">ENTERPRISE SAAS</span>
+                </div>
+                <h3 class="card-title">AutoDetail ERP — Studio Edition</h3>
+                <p class="card-text">
+                  Sistema completo de gestão corporativa e estética automotiva. Arquitetura em containers Docker com Nginx, banco relacional PostgreSQL e esteiras de automação de testes no GitHub Actions.
+                </p>
+                <div class="card-tags">
+                  <span>Docker</span>
+                  <span>PostgreSQL</span>
+                  <span>Node.js</span>
+                  <span>CI/CD</span>
+                </div>
+                <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="btn-card-link">
+                  <span>Acessar Código no GitHub</span>
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 2: RoboLed Partner -->
+            <div class="cinema-project-card layout-inverted" data-tilt>
+              <div class="card-visual-side">
+                <img src="imagens/roboled-site.png" alt="RoboLed Partner" class="card-screenshot" loading="lazy" />
+                <div class="card-glow-overlay"></div>
+              </div>
+              <div class="card-info-side">
+                <div class="card-header-badge">
+                  <span class="badge-num">CASE 02</span>
+                  <span class="badge-type">ROBOTICS & PLATFORM</span>
+                </div>
+                <h3 class="card-title">RoboLed Partner — Ecossistema Integrado</h3>
+                <p class="card-text">
+                  Plataforma comercial e de gestão integrada para rede de entretenimento robótico. Infraestrutura em nuvem no GCP e borda Cloudflare com latência ultra baixa e telemetria em tempo real.
+                </p>
+                <div class="card-tags">
+                  <span>Google Cloud</span>
+                  <span>Cloudflare</span>
+                  <span>Linux Server</span>
+                  <span>Zabbix</span>
+                </div>
+                <a href="https://github.com/luanchaaves" target="_blank" rel="noopener noreferrer" class="btn-card-link">
+                  <span>Ver Ecossistema</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CINEMATIC CONTACT SECTION
+           ====================================================================== -->
+      <section class="cinematic-section" id="contato">
+        <div class="cinematic-container">
+          <div class="cinema-contact-card">
+            <div class="contact-ambient-light" aria-hidden="true"></div>
+            <span class="contact-pill">DISPONIBILIDADE IMEDIATA</span>
+            <h2 class="contact-headline">Pronto para criar a próxima evolução da sua infraestrutura?</h2>
+            <p class="contact-desc">
+              Entre em contato diretamente para conversar sobre projetos, consultorias ou posições em Engenharia DevOps e Cloud.
+            </p>
+
+            <div class="contact-btns-wrap">
+              <a href="mailto:contato@luanchaves.com.br" class="btn-cinema-main">
+                <span>contato@luanchaves.com.br</span>
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+              <a href="https://wa.me/5511993478952" target="_blank" rel="noopener noreferrer" class="btn-cinema-ghost">
+                <i class="bi bi-whatsapp"></i>
+                <span>(11) 99347-8952</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="cinematic-footer">
+      <div class="cinematic-container footer-content">
+        <span>© 2026 Luan Chaves. Engenharia de Infraestrutura & Nuvem.</span>
+        <span class="footer-mode">Proposta Visual B — Cinematic Developer</span>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="proposta-b.js"></script>
+  </body>
+</html>
