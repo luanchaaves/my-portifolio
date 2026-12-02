@@ -40,7 +40,8 @@
     <link rel="icon" type="image/png" href="imagens/logo-transparent.png" />
     <link rel="apple-touch-icon" href="imagens/logo-transparent.png" />
 
-    <!-- Preload Fonts & Critical CSS -->
+    <!-- Preload Hero Image & Fonts -->
+    <link rel="preload" as="image" href="imagens/luan-chaves.png" fetchpriority="high" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -48,15 +49,23 @@
       rel="stylesheet"
     />
 
-    <!-- DevIcons & Bootstrap Icons -->
+    <!-- DevIcons & Bootstrap Icons (Non-blocking) -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+      media="print"
+      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    </noscript>
 
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css" />
@@ -114,7 +123,7 @@
          ====================================================================== -->
     <header class="navbar-wrapper" id="main-header">
       <nav class="navbar-glass-pill" aria-label="Navegação Principal">
-        <a href="#inicio" class="nav-brand" aria-label="Luan Chaves - Página Inicial">
+        <a href="#inicio" class="nav-brand" aria-label="LUAN CHAVES DevOps Engineer">
           <img
             src="imagens/logo-transparent.png"
             alt="Luan Chaves Logo"
@@ -290,6 +299,9 @@
                     class="hero-portrait-img"
                     id="hero-portrait-img"
                     loading="eager"
+                    fetchpriority="high"
+                    width="540"
+                    height="680"
                   />
                   <div class="portrait-gradient-overlay" aria-hidden="true"></div>
                 </div>
@@ -338,6 +350,7 @@
            ====================================================================== -->
       <section class="metrics-section" id="metricas" aria-label="Métricas Fatuais Comprovadas">
         <div class="container">
+          <h2 class="sr-only">Métricas Fatuais Comprovadas</h2>
           <div class="metrics-grid">
             <div class="metric-card reveal">
               <div class="metric-icon-box">
@@ -409,6 +422,8 @@
                   alt="Luan Chaves - Perfil Profissional"
                   class="about-photo"
                   loading="lazy"
+                  width="480"
+                  height="560"
                 />
                 <div class="about-visual-badge">
                   <i class="bi bi-award-fill text-purple"></i>
@@ -1368,7 +1383,7 @@
               <div class="pipeline-stage-inspector" id="pipeline-stage-inspector">
                 <div class="inspector-stage-head">
                   <span class="step-badge" id="step-badge">ETAPA 01 / 10</span>
-                  <h4 id="step-title">Git Commit & Push</h4>
+                  <h3 id="step-title">Git Commit & Push</h3>
                 </div>
                 <p id="step-desc">
                   O desenvolvedor submete um commit com alterações assinadas para o branch de desenvolvimento, acionando o webhook do repositório remoto.

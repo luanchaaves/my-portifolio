@@ -494,6 +494,19 @@ h1, h2, h3, h4, h5, h6 {
   transition: all var(--transition-fast);
 }
 
+/* Screen Reader Only Utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
 /* Mobile Drawer */
 .mobile-drawer {
   position: fixed;
@@ -508,13 +521,16 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: right var(--transition-normal);
-  pointer-events: auto;
+  transition: right var(--transition-normal), visibility var(--transition-normal);
+  visibility: hidden;
+  pointer-events: none;
   box-shadow: var(--shadow-lg);
 }
 
 .mobile-drawer.active {
   right: 0;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .mobile-drawer-header {

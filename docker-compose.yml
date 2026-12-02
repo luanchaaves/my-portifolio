@@ -1,24 +1,47 @@
 version: '3.8'
 
 services:
-  portfolio-staging:
+  portfolio-homolog:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: luanchaves-portfolio-staging
+    container_name: portfolio-luan-homolog
     restart: unless-stopped
     ports:
       - "8088:80"
     healthcheck:
-      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:80/index.html"]
-      interval: 30s
-      timeout: 10s
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:80/health"]
+      interval: 15s
+      timeout: 5s
       retries: 3
       start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'
+          memory: 256M
+        reservations:
+          cpus: '0.10'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
     environment:
-      - NODE_ENV=production
-      - STAGING_PORT=8088
+      - ENVIRONMENT=homologation
+      - APP_NAME=luanchaves-portfolio
+      - APP_VERSION=2.2.0
+      - RELEASE_COMMIT=86a1bbf
     labels:
       - "app=luanchaves-portfolio"
-      - "environment=staging"
+      - "tier=frontend"
+      - "env=homologation"
       - "managed-by=ai-engineering-team"
+    networks:
+      - homolog-net
+
+networks:
+  homolog-net:
+    driver: bridge
+    name: net_portfolio_homolog
