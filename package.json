@@ -1,9 +1,10 @@
 {
-  "name": "my-portifolio-devops",
+  "name": "my-portifolio",
   "version": "2.0.0",
   "description": "Portfólio Profissional de DevOps Engineer de Luan Chaves",
   "main": "index.html",
   "scripts": {
+    "build": "echo 'Static build ready'",
     "start": "npx serve .",
     "lint:js": "node -c app.js",
     "test": "node -c app.js && echo 'All checks passed!'"
@@ -13,14 +14,8 @@
     "cloud",
     "infrastructure",
     "portfolio",
-    "automation",
-    "zabbix",
-    "grafana",
-    "fortigate"
+    "automation"
   ],
   "author": "Luan Chaves <luanchaves1011@gmail.com>",
-  "license": "MIT",
-  "devDependencies": {
-    "playwright": "^1.65.2"
-  }
+  "license": "MIT"
 }
