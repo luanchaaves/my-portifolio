@@ -19,5 +19,8 @@
     "fortigate"
   ],
   "author": "Luan Chaves <luanchaves1011@gmail.com>",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
 }
