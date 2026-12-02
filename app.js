@@ -192,7 +192,8 @@ function initInteractiveTerminal() {
   if (!input || !history) return;
 
   const commands = {
-    help: 'Comandos disponíveis: <span style="color:var(--color-cyan)">curriculo, exp, formacao, cert, skills, contato, whoami, status, clear</span>',
+    help: 'Comandos disponíveis: <span style="color:var(--color-cyan)">projetos, curriculo, exp, formacao, cert, skills, contato, whoami, status, clear</span>',
+    projetos: '<strong>Projetos Estratégicos:</strong><br>1. <strong>Sistema de Gestão & Contratos</strong> (RoboLed) — Local-First, SQLite, PDF Engine, TypeScript [<a href="https://github.com/luanchaaves/system-empresas" target="_blank" style="color:#00C8E0;">github.com/luanchaaves/system-empresas</a>]<br>2. <strong>Sistema Financeiro Inteligente</strong> — Full Stack, Next.js 14, React 18, Prisma ORM, PostgreSQL [<a href="https://github.com/luanchaaves/sistema-financeiro" target="_blank" style="color:#00C8E0;">github.com/luanchaaves/sistema-financeiro</a>]',
     whoami: '<strong>Luan Chaves</strong> — DevOps | Desenvolvedor | Cloud & Infraestrutura<br>Localização: São Bernardo do Campo, São Paulo, Brasil<br>Perfil: Esforçado, Criativo e Flexível (5 anos no mercado de TI)',
     curriculo: '<strong>Resumo Profissional:</strong><br>Profissional DevOps com sólida trajetória em infraestrutura tradicional, evoluindo para automações e hoje focado em confiabilidade, escalabilidade e eficiência operacional.<br>Amplo domínio de Linux, Bash, AWS, GCP, Docker, CI/CD, n8n, Python e JavaScript.',
     resume: '<strong>Resumo Profissional:</strong><br>Profissional DevOps com sólida trajetória em infraestrutura tradicional, evoluindo para automações e hoje focado em confiabilidade, escalabilidade e eficiência operacional.<br>Amplo domínio de Linux, Bash, AWS, GCP, Docker, CI/CD, n8n, Python e JavaScript.',

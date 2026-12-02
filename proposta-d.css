@@ -855,7 +855,7 @@ section {
 
 .mockup-screen-container {
   position: relative;
-  height: 260px;
+  height: 290px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -867,7 +867,13 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.65) contrast(1.1);
+  object-position: top center;
+  filter: brightness(0.92);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+.device-mockup-frame:hover .mockup-placeholder-img {
+  filter: brightness(1);
+  transform: scale(1.02);
 }
 
 .screen-overlay-data {
@@ -1653,8 +1659,14 @@ section {
   }
 
   .mockup-screen-container {
-    height: 210px;
-  }
+  position: relative;
+  height: 290px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #08090D;
+}
 
   /* Ecossistema Tecnológico Mobile Adaptativo */
   .interactive-orbit-experience {
