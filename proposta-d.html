@@ -2,43 +2,47 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>Luan Chaves — DevOps Engineer & Software Developer</title>
   <meta name="description" content="Portfólio profissional de Luan Chaves. Engenharia de software, DevOps, Cloud Computing e Automação de Infraestrutura.">
   
-  <!-- Fonts: Syne, Plus Jakarta Sans, JetBrains Mono -->
+  <!-- Premium Fonts: Sora (Display), Plus Jakarta Sans (Interface/Body), JetBrains Mono (Tech/Mono) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   
-  <!-- FontAwesome -->
+  <!-- FontAwesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   
   <link rel="stylesheet" href="proposta-d.css">
 </head>
 <body class="proposta-d">
-  <!-- Interactive Ambient Cursor Spotlight (Influence B) -->
+  <!-- Interactive Ambient Cursor Spotlight (Desktop only) -->
   <div class="cursor-spotlight" id="cursorSpotlight"></div>
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
-  <!-- Switcher Flutuante entre as Propostas -->
-  <div class="proposal-switcher">
-    <span class="switcher-label">HOMOLOGAÇÃO:</span>
-    <a href="proposta-a.html" class="switcher-btn">A · Editorial</a>
-    <a href="proposta-b.html" class="switcher-btn">B · Cinematic</a>
-    <a href="proposta-c.html" class="switcher-btn">C · Tech Orbit</a>
-    <a href="proposta-d.html" class="switcher-btn active">D · Fusão Definitiva</a>
-  </div>
+  <!-- Switcher Compacto e Responsivo de Homologação -->
+  <aside class="proposal-switcher" id="proposalSwitcher" aria-label="Seletor de Propostas de Homologação">
+    <div class="switcher-inner">
+      <span class="switcher-label">PROPOSTAS:</span>
+      <div class="switcher-links">
+        <a href="proposta-a.html" class="switcher-btn">A</a>
+        <a href="proposta-b.html" class="switcher-btn">B</a>
+        <a href="proposta-c.html" class="switcher-btn">C</a>
+        <a href="proposta-d.html" class="switcher-btn active" title="Proposta D: Versão Definitiva Refinada">D <span class="switcher-pill-tag">Definitiva</span></a>
+      </div>
+    </div>
+  </aside>
 
-  <!-- Header / Navigation (Influence A + Mockup) -->
+  <!-- Header / Navigation (Minimalist, Refined & Touch-Optimized) -->
   <header class="header" id="mainHeader">
     <div class="container nav-container">
-      <a href="#hero" class="nav-brand">
+      <a href="#hero" class="nav-brand" aria-label="Luan Chaves Início">
         <span class="brand-monogram">LC<span class="brand-dot">.</span></span>
       </a>
 
-      <nav class="nav-menu" id="navMenu">
+      <nav class="nav-menu" id="navMenu" aria-label="Navegação Principal">
         <a href="#sobre" class="nav-link">Sobre</a>
         <a href="#projetos" class="nav-link">Projetos</a>
         <a href="#ecossistema" class="nav-link">Tecnologias</a>
@@ -55,22 +59,22 @@
     </div>
   </header>
 
-  <!-- HERO SECTION (Influence A + B + Mockup) -->
+  <!-- HERO SECTION (Refinada: Tipografia Sora Premium + Mobile Espaçoso) -->
   <section class="hero-section" id="hero">
     <div class="container hero-grid">
       <!-- Left: Content & Typographic Monument -->
       <div class="hero-left">
         <div class="hero-pretitle">
           <span class="pretitle-tag">ENGENHARIA</span>
-          <span class="pretitle-separator">·</span>
+          <span class="pretitle-dot">·</span>
           <span class="pretitle-tag">CLOUD</span>
-          <span class="pretitle-separator">·</span>
+          <span class="pretitle-dot">·</span>
           <span class="pretitle-tag">AUTOMAÇÃO</span>
         </div>
 
         <h1 class="hero-title">
-          <span class="title-line"><span class="title-reveal">LUAN</span></span>
-          <span class="title-line"><span class="title-reveal title-accent">CHAVES<span class="title-period">.</span></span></span>
+          <span class="title-line">LUAN</span>
+          <span class="title-line title-second">CHAVES<span class="title-period">.</span></span>
         </h1>
 
         <p class="hero-role">DevOps Engineer & Software Developer.</p>
@@ -97,30 +101,30 @@
           <div class="glow-purple-ambient"></div>
           <div class="glow-cyan-ambient"></div>
 
-          <!-- Subtle Mathematical Orbital Vectors (Influence C + Mockup) -->
-          <svg class="orbital-rings" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="300" cy="300" r="260" stroke="rgba(123, 97, 232, 0.2)" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <!-- Subtle Mathematical Orbital Vectors -->
+          <svg class="orbital-rings" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="300" cy="300" r="260" stroke="rgba(123, 97, 232, 0.22)" stroke-width="1.5" stroke-dasharray="6 6"/>
             <ellipse cx="300" cy="300" rx="280" ry="210" transform="rotate(-25 300 300)" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.2"/>
             <ellipse cx="300" cy="300" rx="240" ry="170" transform="rotate(35 300 300)" stroke="rgba(0, 200, 224, 0.18)" stroke-width="1.2" stroke-dasharray="4 4"/>
           </svg>
 
           <!-- Real Frameless Portrait of Luan Chaves -->
           <div class="portrait-wrapper" id="heroPortrait">
-            <img src="imagens/luan-chaves.png" alt="Luan Chaves — DevOps Engineer & Software Developer" class="hero-photo" id="heroPhoto">
+            <img src="imagens/luan-chaves.png" alt="Luan Chaves — DevOps Engineer & Software Developer" class="hero-photo" id="heroPhoto" loading="eager">
             <div class="portrait-fade-base"></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Hero Footer Status Bar (Influence Mockup) -->
+    <!-- Hero Footer Status Bar -->
     <div class="hero-footer-bar">
       <div class="container footer-bar-inner">
         <div class="location-stamp">
           <span class="live-dot"></span>
           <span>SÃO PAULO, BRASIL / PORTFOLIO 2026</span>
         </div>
-        <a href="#sobre" class="scroll-indicator">
+        <a href="#sobre" class="scroll-indicator" aria-label="Rolar para a seção sobre">
           <span>SCROLL</span>
           <i class="fa-solid fa-arrow-down"></i>
         </a>
@@ -128,7 +132,7 @@
     </div>
   </section>
 
-  <!-- SEÇÃO SOBRE MIM — EDITORIAL STATEMENT (Influence A) -->
+  <!-- 01 / SEÇÃO SOBRE MIM — EDITORIAL STATEMENT -->
   <section class="section-sobre" id="sobre">
     <div class="container">
       <div class="section-tag">
@@ -145,10 +149,10 @@
 
         <div class="sobre-body">
           <p class="body-p">
-            Sou especialista em arquitetura de microsserviços, automação de pipelines CI/CD, esteiras de observabilidade e orquestração de containers. Atuo combinando rigor de engenharia com entrega ágil de valor em produtos digitais complexos.
+            Sou especialista em arquitetura de microsserviços, automação de pipelines CI/CD, esteiras de observabilidade e orquestração de containers. Atuo combinando rigor de engenharia com entrega contínua de valor em plataformas digitais complexas.
           </p>
           <p class="body-p">
-            Com experiência sólida em ambientes Linux corporativos, nuvens públicas (GCP, AWS, Azure), Kubernetes e automação com Docker e scripts avançados, meu foco é garantir disponibilidade 99.9%, segurança por design e eficiência operacional.
+            Com experiência sólida em ambientes Linux corporativos, nuvens públicas (GCP, AWS, Azure), Kubernetes e automação com Docker, meu foco é assegurar disponibilidade 99.9%, segurança por design e máxima eficiência operacional.
           </p>
 
           <div class="sobre-stats-editorial">
@@ -170,7 +174,7 @@
     </div>
   </section>
 
-  <!-- PROJETOS ESTRATÉGICOS — GRANDE ESCALA EDITORIAL & CINEMATOGRÁFICA (Influence A + B) -->
+  <!-- 02 / PROJETOS ESTRATÉGICOS — GRANDE ESCALA EDITORIAL & CINEMATOGRÁFICA -->
   <section class="section-projetos" id="projetos">
     <div class="container">
       <div class="section-header-flex">
@@ -232,7 +236,7 @@
                   <span></span><span></span><span></span>
                 </div>
                 <div class="mockup-screen-container">
-                  <img src="imagens/luan-chaves.png" alt="AutoDetail ERP Dashboard" class="mockup-placeholder-img" style="filter: brightness(0.7) contrast(1.1); object-fit: cover; width: 100%; height: 100%;">
+                  <img src="imagens/luan-chaves.png" alt="AutoDetail ERP Dashboard" class="mockup-placeholder-img">
                   <div class="screen-overlay-data">
                     <div class="data-pill"><i class="fa-solid fa-server"></i> API Cluster: Healthy</div>
                     <div class="data-pill"><i class="fa-solid fa-bolt"></i> Latência p99: 18ms</div>
@@ -253,7 +257,7 @@
               </div>
               <h3 class="project-title">RoboLed Partner & Infra Hub</h3>
               <p class="project-summary">
-                Ecossistema de esteiras de automação e observabilidade para plataformas comerciais da RoboLed Partner. Integração de orquestração de servidores, esteiras CI/CD com GitHub Actions, monitoramento Zabbix e Grafana distribuído.
+                Ecossistema de esteiras de automação e observabilidade para plataformas comerciais da RoboLed Partner. Integração de orquestração de servidores, pipelines CI/CD com GitHub Actions, monitoramento Zabbix e Grafana distribuído.
               </p>
               
               <div class="project-tech-tags">
@@ -320,7 +324,7 @@
     </div>
   </section>
 
-  <!-- ECOSSISTEMA TECNOLÓGICO INTERATIVO — VETORIAL BEZIER DINÂMICO (Influence C) -->
+  <!-- 03 / ECOSSISTEMA TECNOLÓGICO INTERATIVO -->
   <section class="section-ecossistema" id="ecossistema">
     <div class="container">
       <div class="section-header-flex">
@@ -333,7 +337,7 @@
 
       <div class="interactive-orbit-experience" id="orbitContainer">
         <!-- Background SVG Canvas for Bezier Cables -->
-        <svg class="bezier-canvas" id="bezierCanvas"></svg>
+        <svg class="bezier-canvas" id="bezierCanvas" aria-hidden="true"></svg>
 
         <!-- Central Core Node -->
         <div class="core-hub-node" id="coreHub">
@@ -347,7 +351,6 @@
 
         <!-- Orbiting Technology Nodes categorized by Domain -->
         <div class="nodes-wrapper">
-          <!-- Domain: Cloud & Infrastructure -->
           <div class="tech-node" data-tech="gcp" data-domain="Cloud & Infra" data-desc="Google Cloud Platform: Compute Engine, Cloud Run, VPC, IAM e Cloud Storage." style="--angle: 25deg; --dist: 250px;">
             <i class="fa-brands fa-google"></i>
             <span class="node-name">Google Cloud</span>
@@ -390,14 +393,14 @@
             <span class="inspector-badge" id="inspDomain">Selecione uma Tecnologia</span>
             <span class="inspector-status"><span class="dot"></span> Ativo</span>
           </div>
-          <h4 class="inspector-title" id="inspTitle">Passe o cursor sobre os nós</h4>
+          <h4 class="inspector-title" id="inspTitle">Toque ou passe o cursor sobre os nós</h4>
           <p class="inspector-desc" id="inspDesc">Os cabos Bezier conectam dinamicamente a competência ao nó central de arquitetura.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIÊNCIA PROFISSIONAL — EDITORIAL TIMELINE (Influence A + B) -->
+  <!-- 04 / EXPERIÊNCIA PROFISSIONAL -->
   <section class="section-experiencia" id="experiencia">
     <div class="container">
       <div class="section-header-flex">
@@ -463,7 +466,7 @@
     </div>
   </section>
 
-  <!-- DEVOPS LAB & TERMINAL COMPLEMENTAR (Influence B) -->
+  <!-- 05 / DEVOPS LAB & TERMINAL COMPLEMENTAR -->
   <section class="section-terminal" id="terminal-section">
     <div class="container">
       <div class="section-header-flex">
@@ -500,7 +503,7 @@
     </div>
   </section>
 
-  <!-- CONTATO & FOOTER (Influence A + B) -->
+  <!-- CONTATO & FOOTER -->
   <footer class="section-contato" id="contato">
     <div class="container">
       <div class="footer-callout">
@@ -542,7 +545,7 @@
           © 2026 Luan Chaves. Todos os direitos reservados.
         </div>
         <div class="tech-signature">
-          Proposta D — Creative Engineering Experience
+          Proposta D — Creative Engineering Experience (Refinada)
         </div>
       </div>
     </div>

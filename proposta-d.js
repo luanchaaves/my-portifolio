@@ -1,6 +1,6 @@
 /**
- * PROPOSTA D — CREATIVE ENGINEERING EXPERIENCE
- * Interactivity, Motion & Orbit Canvas Engine
+ * PROPOSTA D — CREATIVE ENGINEERING EXPERIENCE (REFINADA)
+ * Interactivity, Motion & Responsive Touch Engine
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -12,9 +12,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* --------------------------------------------------------------------------
-   1. Interactive Cursor & Ambient Spotlight (Influence B + A)
+   1. Interactive Cursor & Ambient Spotlight (Desktop only)
    -------------------------------------------------------------------------- */
 function initCursorSpotlight() {
+  if (window.innerWidth <= 1024) return;
+
   const spotlight = document.getElementById('cursorSpotlight');
   const dot = document.getElementById('cursorDot');
   const ring = document.getElementById('cursorRing');
@@ -63,16 +65,16 @@ function initHeaderScroll() {
   if (!header) return;
 
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) {
+    if (window.scrollY > 30) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
     }
-  });
+  }, { passive: true });
 }
 
 /* --------------------------------------------------------------------------
-   3. Interactive Orbit Canvas & Dynamic Bezier Cables (Influence C)
+   3. Interactive Orbit Canvas & Dynamic Bezier Cables (Desktop & Mobile Touch)
    -------------------------------------------------------------------------- */
 function initOrbitCanvas() {
   const container = document.getElementById('orbitContainer');
@@ -121,39 +123,44 @@ function initOrbitCanvas() {
     svg.innerHTML = svgHtml;
   }
 
-  // Event Listeners for Nodes
+  function selectNode(node) {
+    nodes.forEach(n => n.classList.remove('active-node'));
+    node.classList.add('active-node');
+    
+    const domain = node.getAttribute('data-domain');
+    const title = node.querySelector('.node-name').textContent;
+    const desc = node.getAttribute('data-desc');
+
+    inspDomain.textContent = domain;
+    inspTitle.textContent = title;
+    inspDesc.textContent = desc;
+
+    updateCables(node);
+  }
+
+  // Event Listeners for Nodes (Hover on Desktop, Tap on Mobile)
   nodes.forEach(node => {
-    node.addEventListener('mouseenter', () => {
-      nodes.forEach(n => n.classList.remove('active-node'));
-      node.classList.add('active-node');
-      
-      const domain = node.getAttribute('data-domain');
-      const title = node.querySelector('.node-name').textContent;
-      const desc = node.getAttribute('data-desc');
-
-      inspDomain.textContent = domain;
-      inspTitle.textContent = title;
-      inspDesc.textContent = desc;
-
-      updateCables(node);
-    });
+    node.addEventListener('mouseenter', () => selectNode(node));
+    node.addEventListener('click', () => selectNode(node));
 
     node.addEventListener('mouseleave', () => {
-      node.classList.remove('active-node');
-      updateCables(null);
+      if (window.innerWidth > 768) {
+        node.classList.remove('active-node');
+        updateCables(null);
+      }
     });
   });
 
-  window.addEventListener('resize', () => updateCables(null));
+  window.addEventListener('resize', () => updateCables(null), { passive: true });
   setTimeout(() => updateCables(null), 300);
 }
 
 /* --------------------------------------------------------------------------
-   4. 3D Tilt Effect on Case Studies (Influence B)
+   4. 3D Tilt Effect on Case Studies (Desktop only)
    -------------------------------------------------------------------------- */
 function initTiltCards() {
-  const cards = document.querySelectorAll('[data-tilt]');
   if (window.innerWidth <= 1024) return;
+  const cards = document.querySelectorAll('[data-tilt]');
 
   cards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
@@ -164,10 +171,10 @@ function initTiltCards() {
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
 
-      const rotateX = ((y - centerY) / centerY) * -4;
-      const rotateY = ((x - centerX) / centerX) * 4;
+      const rotateX = ((y - centerY) / centerY) * -3.5;
+      const rotateY = ((x - centerX) / centerX) * 3.5;
 
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-3px)`;
     });
 
     card.addEventListener('mouseleave', () => {
